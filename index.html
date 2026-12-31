@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio de Luca Correia — affiches, photographie et identités visuelles, 2026."
+    />
+    <title>Portfolio — Luca Correia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      addEventListener("DOMContentLoaded", function () {
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+      });
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#projets">Aller aux projets</a>
+
+    <!-- Accueil = frame « portfolio 8 » -->
+    <div class="page">
+      <div class="grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <header class="topbar">
+        <a class="topbar__link" href="#top">Portfolio</a>
+        <span class="topbar__link">2026</span>
+        <a class="topbar__link" href="mailto:bonjour@lucacorreia.fr">Contact</a>
+        <span class="topbar__link">Luca Correia</span>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <h1 id="hero-title">Hi, Im<br />Luca Correia.</h1>
+        </section>
+
+        <section id="projets" class="projects" aria-label="Projets">
+          <div class="projects__grid" id="projects-grid"></div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>© Luca Lopes Correia</span>
+      </footer>
+    </div>
+
+    <!-- Vue projet = frames jazz1-4, Journal de stage1-5, Photo Pic1-5,
+         Photo Montreux1-2, Debris1-2, Portes1-2 et music1-2 -->
+    <div class="project-view" id="project-view" hidden>
+      <div class="pv-shell">
+        <div class="grid-lines grid-lines--pv" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+
+        <header class="topbar topbar--pv">
+          <a class="topbar__link" href="#top" data-close>Portfolio</a>
+          <span class="topbar__link">2026</span>
+          <a class="topbar__link" href="mailto:bonjour@lucacorreia.fr">Contact</a>
+          <span class="topbar__link">Luca Correia</span>
+        </header>
+
+        <div class="pv-stage" id="pv-stage">
+          <div class="pv-frame">
+            <h2 class="pv-title" id="pv-title"></h2>
+            <p class="pv-desc" id="pv-desc"></p>
+            <div class="pv-art" id="pv-art"></div>
+
+            <button type="button" class="pv-nav pv-nav--prev" id="pv-prev" aria-label="Image précédente"></button>
+            <button type="button" class="pv-nav pv-nav--next" id="pv-next" aria-label="Image suivante"></button>
+
+            <nav class="pv-dots" id="pv-dots" aria-label="Choisir une image"></nav>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agrandissement de l'image du projet (clic sur le visuel) -->
+      <div class="pv-zoom" id="pv-zoom" role="dialog" aria-modal="true" aria-label="Projet en grand" hidden>
+        <button type="button" class="pv-zoom__close" id="pv-zoom-close" aria-label="Revenir au projet">×</button>
+        <button type="button" class="pv-zoom__nav pv-zoom__nav--prev" id="pv-zoom-prev" aria-label="Image précédente"></button>
+        <button type="button" class="pv-zoom__nav pv-zoom__nav--next" id="pv-zoom-next" aria-label="Image suivante"></button>
+        <div class="pv-zoom__stage" id="pv-zoom-stage"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
